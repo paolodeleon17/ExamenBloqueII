@@ -52,9 +52,9 @@ const cerrarModo = document.getElementById("cerrarModo");
 
 //Información para las tarjetas
 const infoHobbies = {
-    "basketball": {
-        titulo: "Basketball",
-        descripcion: "Me encanta ver y jugar basketball, en lo personal es mi deporte favorito por muchas razones y me encanta."
+    "atletismo": {
+        titulo: "Atletismo",
+        descripcion: "Me apasiona el entrenamiento constante y la disciplina que el atletismo aporta a mi rutina. Correr me ayuda a mantener la mente enfocada y superar mis propios límites físicas."
     },
     "comic": {
         titulo: "Cómics",

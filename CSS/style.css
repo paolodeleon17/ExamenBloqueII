@@ -1,10 +1,10 @@
 :root{
-    --bs-body-color: #6b9cce;
+    --bs-body-color: #0e0347;
     --bs-green: #1abc9c;;
     --bs-teal: #bce5ab;
     --bs-purple: #6f42c1;
-    --bs-blue: #0e4f91;
-    --bs-gray: #052c4e8d;
+    --bs-blue: #dde00de7;
+    --bs-gray: #fbff05cc;
 }
 
 body{
@@ -124,7 +124,7 @@ nav {
 
 .info{
     font-size: 2rem;
-    background-image: url(../assets/img/fondo.jpg);
+    background-image: url(../assets/img/photo-1614850523011-8f49ffc73908.avif);
     /* background-size: cover; // La imagen cubre la totalidad del espacio*/
 }
 
@@ -180,7 +180,7 @@ nav {
 
 
 .sobre-mi{
-    background-image: url(../assets/img/fondo.jpg);
+    background-image: url(../assets/img/photo-1614850523011-8f49ffc73908.avif);
     /* background-size: cover; // La imagen cubre la totalidad del espacio*/
 }
 
